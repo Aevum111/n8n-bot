@@ -1,5 +1,1 @@
-FROM n8nio/n8n:latest
 
-ENV N8N_API_ENABLED=true
-
-EXPOSE 5678
